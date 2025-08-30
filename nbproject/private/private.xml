@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/home/abhi/Banking_Application_servlet/BankApplication/web/AdminDashboard.jsp</file>
+            <file>file:/home/abhi/Banking_Application_servlet/BankApplication/web/ManagerDashboard.jsp</file>
+            <file>file:/home/abhi/Banking_Application_servlet/BankApplication/src/java/NewUser/UpdatingServlet.java</file>
+            <file>file:/home/abhi/Banking_Application_servlet/BankApplication/web/UpdateCustomer.jsp</file>
+            <file>file:/home/abhi/Banking_Application_servlet/BankApplication/web/AddCustomer.jsp</file>
+            <file>file:/home/abhi/Banking_Application_servlet/BankApplication/src/java/NewUser/UpdateCustomerServlet.java</file>
+            <file>file:/home/abhi/Banking_Application_servlet/BankApplication/src/java/DataBaseConn/dbConnection.java</file>
+            <file>file:/home/abhi/Banking_Application_servlet/BankApplication/web/Report.jsp</file>
+            <file>file:/home/abhi/Banking_Application_servlet/BankApplication/web/AddManager.jsp</file>
+            <file>file:/home/abhi/Banking_Application_servlet/BankApplication/src/java/NewUser/AddCustomerServlet1.java</file>
+            <file>file:/home/abhi/Banking_Application_servlet/BankApplication/src/conf/MANIFEST.MF</file>
+            <file>file:/home/abhi/Banking_Application_servlet/BankApplication/web/AddCustomer1.jsp</file>
+            <file>file:/home/abhi/Banking_Application_servlet/BankApplication/web/index.jsp</file>
+            <file>file:/home/abhi/Banking_Application_servlet/BankApplication/src/java/NewUser/CustomerOperationServlet.java</file>
+            <file>file:/home/abhi/Banking_Application_servlet/BankApplication/src/java/NewUser/AddManagerServlet.java</file>
+            <file>file:/home/abhi/Banking_Application_servlet/BankApplication/web/OptionReport.jsp</file>
+            <file>file:/home/abhi/Banking_Application_servlet/BankApplication/src/java/Authentication/LoginServlet.java</file>
+            <file>file:/home/abhi/Banking_Application_servlet/BankApplication/src/java/NewUser/ReportServlet.java</file>
+            <file>file:/home/abhi/Banking_Application_servlet/BankApplication/web/CustomerOperationBalance.jsp</file>
+            <file>file:/home/abhi/Banking_Application_servlet/BankApplication/web/login.jsp</file>
+            <file>file:/home/abhi/Banking_Application_servlet/BankApplication/src/java/Authentication/LogoutServlet.java</file>
+            <file>file:/home/abhi/Banking_Application_servlet/BankApplication/web/CustomerDashboard.jsp</file>
+            <file>file:/home/abhi/Banking_Application_servlet/BankApplication/src/java/NewUser/AdminServlet.java</file>
+            <file>file:/home/abhi/Banking_Application_servlet/BankApplication/src/java/NewUser/AddCustomerServlet.java</file>
+            <file>file:/home/abhi/Banking_Application_servlet/BankApplication/web/CustomerOperation.jsp</file>
+            <file>file:/home/abhi/Banking_Application_servlet/BankApplication/src/java/NewUser/AddBranchServlet.java</file>
+            <file>file:/home/abhi/Banking_Application_servlet/BankApplication/src/java/NewUser/User.java</file>
+            <file>file:/home/abhi/Banking_Application_servlet/BankApplication/web/WEB-INF/web.xml</file>
+            <file>file:/home/abhi/Banking_Application_servlet/BankApplication/web/META-INF/context.xml</file>
+            <file>file:/home/abhi/Banking_Application_servlet/BankApplication/web/CreateBranch.jsp</file>
+        </group>
+    </open-files>
+</project-private>
