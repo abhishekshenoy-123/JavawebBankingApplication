@@ -1,33 +1,47 @@
-# JavaBankingApplication
+# Java Banking Application
 
-A full-stack banking web application built with **Java Servlets**, **JSP**, and **MySQL** — supporting role-based access control, CRUD operations, and secure session management.
+> A role-based banking web app built with Java Servlets, JSP, and MySQL
 
----
-
-## Tech Stack
-
-| Layer      | Technology              |
-|------------|-------------------------|
-| Frontend   | JSP, HTML, CSS          |
-| Backend    | Java Servlets (JDK 8+)  |
-| Database   | MySQL                   |
-| Server     | Apache Tomcat 9+        |
+![Java](https://img.shields.io/badge/Java-JDK%208%2B-blue?style=flat-square)
+![Tomcat](https://img.shields.io/badge/Tomcat-9%2B-orange?style=flat-square)
+![MySQL](https://img.shields.io/badge/Database-MySQL-green?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT-purple?style=flat-square)
 
 ---
 
 ## Features
 
-### Authentication
-- Secure login/logout via Servlets and HTTP Sessions
-- Role-based access: **Admin**, **Manager**, **Customer**
+| Module | Description |
+|---|---|
+| Role-based auth | Admin, Manager, Customer access with secure HTTP sessions |
+| Full CRUD | Create, read, update, delete for customers, branches & managers |
+| Dynamic dashboards | Separate JSP dashboards tailored per role |
+| Dual validation | Frontend JSP forms + backend Servlet validation |
 
-### Dashboards
-- Dedicated dashboards per role
-- Forms for adding customers, creating branches, and performing transactions
-- Frontend and backend input validation
+---
 
-### CRUD Operations
-Manage **Customers**, **Branches**, and **Managers** with full create, read, update, and delete support backed by MySQL.
+## Architecture
+
+This project follows an MVC-like pattern:
+
+```
+View  →  JSP + HTML/CSS     (dynamic pages, forms, dashboards)
+  ↓
+Controller  →  Java Servlets  (request handling, business logic, sessions)
+  ↓
+Model  →  MySQL + JDBC        (persistent data storage)
+```
+
+---
+
+## Tech Stack
+
+| Layer | Technology |
+|---|---|
+| Frontend | JSP, HTML, CSS |
+| Backend | Java Servlets (JDK 8+) |
+| Database | MySQL |
+| Server | Apache Tomcat 9+ |
 
 ---
 
@@ -46,47 +60,37 @@ JavaBankingApplication/
 │       ├── CustomerOperationServlet.java
 │       ├── ReportServlet.java
 │       └── UpdateCustomerServlet.java
-├── WebContent/
-│   ├── index.jsp
-│   ├── login.jsp
-│   ├── AdminDashboard.jsp
-│   ├── ManagerDashboard.jsp
-│   ├── CustomerDashboard.jsp
-│   ├── AddCustomer.jsp
-│   ├── CreateBranch.jsp
-│   ├── UpdateCustomer.jsp
-│   ├── CustomerOperation.jsp
-│   └── WEB-INF/
-│       └── web.xml
+└── WebContent/
+    ├── index.jsp
+    ├── login.jsp
+    ├── AdminDashboard.jsp
+    ├── ManagerDashboard.jsp
+    ├── CustomerDashboard.jsp
+    ├── AddCustomer.jsp
+    ├── CreateBranch.jsp
+    ├── UpdateCustomer.jsp
+    └── WEB-INF/
+        └── web.xml
 ```
-
----
-
-## Prerequisites
-
-- Java JDK 8 or higher
-- Apache Tomcat 9 or above
-- MySQL Server
-- Eclipse IDE or Spring Tool Suite (STS)
 
 ---
 
 ## Getting Started
 
-### 1. Clone the Repository
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/your-username/JavaBankingApplication.git
 cd JavaBankingApplication
 ```
 
-### 2. Set Up the Database
+### 2. Set up the database
 
 ```sql
 CREATE DATABASE banking_db;
 ```
 
-Import the provided SQL schema (if available), then update the DB credentials in your servlet connection class:
+Update JDBC credentials in your connection class:
 
 ```java
 String url  = "jdbc:mysql://localhost:3306/banking_db";
@@ -94,15 +98,11 @@ String user = "root";
 String pass = "your_password";
 ```
 
-### 3. Configure the Server
+### 3. Deploy to Tomcat
 
-1. Open the project in Eclipse / STS as a **Dynamic Web Project**
-2. Add and configure an Apache Tomcat server in the IDE
-3. Deploy the project to Tomcat
+Open the project in Eclipse / STS as a **Dynamic Web Project**, add Apache Tomcat 9+, and deploy.
 
-### 4. Run the Application
-
-Start Tomcat and navigate to:
+### 4. Open in browser
 
 ```
 http://localhost:8080/JavaBankingApplication
@@ -110,16 +110,15 @@ http://localhost:8080/JavaBankingApplication
 
 ---
 
-## Architecture Overview
+## Prerequisites
 
-This project follows an MVC-like pattern:
-
-- **Model** — MySQL database accessed via JDBC
-- **View** — JSP pages render dynamic HTML
-- **Controller** — Java Servlets handle HTTP requests, business logic, and session state
+- Java JDK 8 or higher
+- Apache Tomcat 9+
+- MySQL Server
+- Eclipse IDE or Spring Tool Suite (STS)
 
 ---
 
 ## License
 
-This project is open source. Feel free to use, modify, and distribute with attribution.
+This project is open source and available under the [MIT License](LICENSE).
